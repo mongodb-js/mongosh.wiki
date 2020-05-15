@@ -1,4 +1,4 @@
-Welcome to Mongosh wiki!
+Welcome to the MongoDB Shell wiki!
 
 If you are looking to report an issue, please do so on [our Jira project](https://jira.mongodb.org/projects/MONGOSH).
 
@@ -70,7 +70,7 @@ $ mongosh [options] [db address]
 ```
 
 ## REPL
-Mongosh is built on top of [Node.js REPL](https://nodejs.org/), which means it comes with a few built in features that you might be used to when working in node.
+The MongoDB Shell is built on top of [Node.js REPL](https://nodejs.org/), which means it comes with a few built in features that you might be used to when working in node.
 ### Editor
 You can access the editor with `.editor` to edit more comprehensive multiline functions.
 ```shell
@@ -102,7 +102,7 @@ Node.js core modules (e.g. `fs`, `path`, `util`) are automatically loaded and do
 ```
 
 ## Telemetry
-Mongosh collects telemetry data on command and function usage by default. If you’d like to opts out, you can run:
+The MongoDB Shell collects telemetry data on command and function usage by default. If you’d like to opts out, you can run:
 ```shell
 > disableTelemetry()
 ```
